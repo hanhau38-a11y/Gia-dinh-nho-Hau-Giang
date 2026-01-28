@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <link rel="manifest" href="manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Gia đình nhỏ Hậu Giang">
+<link rel="apple-touch-icon" href="icon.png">
+<meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gia đình nhỏ Hậu Giang</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>💖 Gia đình nhỏ Hậu Giang</h1>
+
+<div class="month-box">
+  📅 Tháng:
+  <input type="month" id="monthPicker">
+</div>
+
+<!-- ===== THU ===== -->
+<section class="box thu">
+  <h2>💰 THU</h2>
+
+  <div class="row">
+    <span>💼 Lương</span>
+    <input type="number" id="luongInput">
+    <input type="number" id="luongTotal" disabled>
+  </div>
+
+  <div class="row">
+    <span>🛒 Buôn bán</span>
+    <input type="number" id="banInput">
+    <input type="number" id="banTotal" disabled>
+  </div>
+
+  <div class="row">
+    <span>➕ Khác</span>
+    <input type="number" id="khacInput">
+    <input type="number" id="khacTotal" disabled>
+  </div>
+</section>
+
+<!-- ===== PHÂN CHIA ===== -->
+<section class="box chia">
+  <h2>📊 PHÂN CHIA</h2>
+
+  <div class="row"><span>🏠 Sinh hoạt</span><input id="pc_sinhhoat"></div>
+  <div class="row"><span>📚 Học tập</span><input id="pc_hoctap"></div>
+  <div class="row"><span>🍜 Ăn uống</span><input id="pc_anuong"></div>
+  <div class="row"><span>🛍️ Mua sắm</span><input id="pc_muasam"></div>
+  <div class="row"><span>➕ Khác</span><input id="pc_khac"></div>
+
+  <div class="row saving">
+    <span>💰 Tiết kiệm</span>
+    <input id="tkInput" placeholder="Nhập tháng này">
+    <input id="tkTotal" disabled placeholder="Tổng tiết kiệm">
+  </div>
+</section>
+
+<!-- ===== CHI ===== -->
+<section class="box chi">
+  <h2>🧾 CHI</h2>
+
+  <!-- MỤC 1: GHI CHI -->
+  <div class="box-note">
+    <input id="chiNote" placeholder="Nội dung chi">
+    <select id="chiCategory">
+      <option value="sinhhoat">Sinh hoạt</option>
+      <option value="hoctap">Học tập</option>
+      <option value="anuong">Ăn uống</option>
+      <option value="muasam">Mua sắm</option>
+      <option value="khac">Khác</option>
+    </select>
+    <input type="number" id="chiAmount" placeholder="Số tiền">
+    <button id="btnAddChi">➕ Thêm khoản chi</button>
+  </div>
+
+  <!-- MỤC 2: TỔNG CHI + CÒN LẠI -->
+  <div class="row">
+    <span>Sinh hoạt</span>
+    <input id="tongchi_sinhhoat" disabled>
+    <input id="con_sinhhoat" disabled>
+  </div>
+  <div class="row">
+    <span>Học tập</span>
+    <input id="tongchi_hoctap" disabled>
+    <input id="con_hoctap" disabled>
+  </div>
+  <div class="row">
+    <span>Ăn uống</span>
+    <input id="tongchi_anuong" disabled>
+    <input id="con_anuong" disabled>
+  </div>
+  <div class="row">
+    <span>Mua sắm</span>
+    <input id="tongchi_muasam" disabled>
+    <input id="con_muasam" disabled>
+  </div>
+  <div class="row">
+    <span>Khác</span>
+    <input id="tongchi_khac" disabled>
+    <input id="con_khac" disabled>
+  </div>
+
+  <!-- MỤC 3: LỊCH SỬ -->
+  <h3>📜 Lịch sử chi</h3>
+  <ul id="chiList"></ul>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>

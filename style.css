@@ -1,0 +1,66 @@
+body{
+  font-family:-apple-system,BlinkMacSystemFont,sans-serif;
+  background:#f4f6fb;
+  padding:15px;
+}
+h1{text-align:center}
+
+.box{
+  background:#fff;
+  border-radius:15px;
+  padding:15px;
+  margin-bottom:20px;
+  box-shadow:0 4px 12px rgba(0,0,0,.1)
+}
+.thu{border-left:6px solid #4caf50}
+.chia{border-left:6px solid #2196f3}
+.chi{border-left:6px solid #f44336}
+
+.row{
+  display:grid;
+  grid-template-columns:1fr 1fr 1fr;
+  gap:8px;
+  margin-bottom:10px;
+  align-items:center
+}
+input,select{
+  padding:6px;
+  border-radius:8px;
+  border:1px solid #ccc
+}
+input:disabled{background:#eee}
+
+.month-box{text-align:center;margin-bottom:15px}
+
+.saving{
+  background:#fff3cd;
+  padding:10px;
+  border-radius:10px
+}
+
+.box-note{
+  background:#f9f9f9;
+  padding:10px;
+  border-radius:10px;
+  margin-bottom:10px
+}
+.box-note button{
+  width:100%;
+  margin-top:8px;
+  padding:8px;
+  border:none;
+  border-radius:10px;
+  background:#f44336;
+  color:#fff
+}
+
+#chiList{
+  list-style:none;
+  padding:0
+}
+#chiList li{
+  background:#fff;
+  margin-bottom:6px;
+  padding:8px;
+  border-radius:8px
+}
